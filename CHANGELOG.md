@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## 0.8.3 - 2026-12-04
+
+### Security
+
+- Release binaries are built with Go 1.27.4 and updated golang.org/x dependencies, picking up the latest standard-library and crypto fixes.
+- Updated age to v1.4.0: reading a malformed env.shenv with an extremely long armor line no longer buffers it unbounded in memory.
+
 ## 0.8.2 - 2026-11-02
 
 ### Changed
